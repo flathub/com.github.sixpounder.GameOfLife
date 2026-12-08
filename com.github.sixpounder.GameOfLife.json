@@ -18,7 +18,8 @@
         "env": {
             "G_MESSAGES_DEBUG": "none",
             "RUST_BACKTRACE": "1",
-            "RUST_LOG": "game-of-life=debug,glib=debug"
+            "RUST_LOG": "game-of-life=debug,glib=debug",
+            "CARGO_HOME": "/run/build/game-of-life/cargo"
         }
     },
     "cleanup": [
